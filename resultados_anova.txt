@@ -1,0 +1,45 @@
+datos$actividad_fisica: Alta
+
+	Shapiro-Wilk normality test
+
+data:  dd[x, ]
+W = 0.95943, p-value = 0.2996
+
+-------------------------------------------------------------------------- 
+datos$actividad_fisica: Baja
+
+	Shapiro-Wilk normality test
+
+data:  dd[x, ]
+W = 0.96819, p-value = 0.491
+
+-------------------------------------------------------------------------- 
+datos$actividad_fisica: Moderada
+
+	Shapiro-Wilk normality test
+
+data:  dd[x, ]
+W = 0.98139, p-value = 0.8612
+
+Analysis of Variance Table
+
+Response: desviaciones
+                                 Df  Sum Sq Mean Sq F value Pr(>F)
+datos_completos$actividad_fisica  2   56.07  28.034  0.8884  0.415
+Residuals                        87 2745.21  31.554               
+                 Df Sum Sq Mean Sq F value Pr(>F)  
+actividad_fisica  2    447   223.6   2.674 0.0746 .
+Residuals        87   7273    83.6                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = glucosa_ayunas_mg_dl ~ actividad_fisica, data = datos)
+
+$actividad_fisica
+                   diff        lwr       upr     p adj
+Baja-Alta      5.460000 -0.1693699 11.089370 0.0592889
+Moderada-Alta  2.733333 -2.8960366  8.362703 0.4815285
+Moderada-Baja -2.726667 -8.3560366  2.902703 0.4832271
+

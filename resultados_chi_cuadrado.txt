@@ -1,0 +1,7 @@
+
+	Pearson's Chi-squared test
+
+data:  tabla_actividad_sueno
+X-squared = 7.1849, df = 2, p-value = 0.02753
+
+[1] 0.2825455

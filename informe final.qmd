@@ -1,0 +1,34 @@
+---
+title: "Analisis estadistico de salud."
+author: "magallanes carbajal"
+format: html
+editor: visual
+---
+
+# Introducción
+
+En este trabajo se realizó un análisis estadístico de una base de datos relacionada con la salud y la actividad física. Se utilizaron herramientas estadísticas en R para organizar, describir y analizar la información.
+
+# Análisis estadístico
+
+```         
+list.files()Análisis exploratorio y descriptivo
+```
+
+Se analizaron las variables cuantitativas y cualitativas de la base de datos, utilizando medidas descriptivas y tablas de frecuencia.
+
+## Pruebas estadísticas
+
+Se aplicaron pruebas estadísticas para evaluar la relación entre la actividad física, la calidad del sueño, la glucosa en ayunas y la circunferencia abdominal.
+
+## Gráficos
+
+Se elaboraron gráficos para representar los resultados obtenidos.
+
+# Interpretación de resultados
+
+Los resultados permitieron identificar las características de los participantes y analizar las relaciones entre las variables estudiadas.
+
+# Conclusiones
+
+El análisis estadístico permitió conocer el comportamiento de las variables estudiadas y aplicar pruebas estadísticas para responder las preguntas de investigaciónlist.files()

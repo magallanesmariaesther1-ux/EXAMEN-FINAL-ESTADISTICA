@@ -1,0 +1,31 @@
+
+Call:
+lm(formula = glucosa_ayunas_mg_dl ~ circunferencia_abdominal_cm, 
+    data = datos)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-16.8017  -6.3053  -0.3993   5.9124  21.4749 
+
+Coefficients:
+                            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                  52.8735     9.3894   5.631 2.11e-07 ***
+circunferencia_abdominal_cm   0.4758     0.1060   4.491 2.15e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 8.449 on 88 degrees of freedom
+Multiple R-squared:  0.1864,	Adjusted R-squared:  0.1772 
+F-statistic: 20.17 on 1 and 88 DF,  p-value: 2.145e-05
+
+                                2.5 %     97.5 %
+(Intercept)                 34.214053 71.5329583
+circunferencia_abdominal_cm  0.265264  0.6864256
+
+	Shapiro-Wilk normality test
+
+data:  residuals(modelo_regresion)
+W = 0.99021, p-value = 0.7461
+
+[1] 0.2680434
+[1] 0.6046473
